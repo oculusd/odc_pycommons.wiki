@@ -2,4 +2,4 @@
 
 Here is a list of examples documented in the wiki area:
 
-* `Ping` example - most basic test of the library.
+* [`Ping` example](Ping Example] - most basic test of the library.
