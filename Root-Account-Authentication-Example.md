@@ -1,3 +1,5 @@
+Applicable Releases: `release-0.2.0`
+
 # Aim of this example
 
 In many operations a bearer token is required to authorize the request. To obtain a bearer token, the user - in this case the `Root Account` - has to authenticate by supplying credentials.
