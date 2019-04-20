@@ -1,3 +1,5 @@
+Applicable Releases: `release-0.2.0`
+
 # Aim of the function
 
 The `Ping` function is a quick way to verify that the API is up and functioning. When called, the system also does some basic back-end checks to ensure all is ok. Whenever you struggle to connect to the API, this should be your goto function to eliminate any obvious networking or back-end issues.
