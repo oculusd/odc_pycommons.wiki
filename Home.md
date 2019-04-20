@@ -10,3 +10,7 @@ Try one of the following resources:
 
 * [Examples](Examples) - Some code examples to get you going. Each example will also contain some explanatory notes
 * More [documentation](https://docs.oculusd.com/index.html)
+
+# Release alignment
+
+The documentation was aligned to [release-0.2.0](https://github.com/oculusd/odc_pycommons/releases) on 20 April 2019
