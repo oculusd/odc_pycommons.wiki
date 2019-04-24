@@ -133,7 +133,7 @@ True
 False
 ```
 
-Parameters for the `StringDataValidator.`**`validate`** method:
+Parameters for the `StringDataValidator.``**validate**` method:
 
 | Parameter Name | Required | Default value |
 |:--------------:|:--------:|---------------|
