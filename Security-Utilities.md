@@ -146,4 +146,35 @@ Parameters for the `StringDataValidator.validate` method:
 
 ## Example usage of `NumberDataValidator`
 
-Todo...
+A class to easily validate various types of numbers as numbers.
+
+The following numbers will be considered valid:
+
+* Integer
+* Float
+* Decimal
+* String containing an Integer or Float
+
+Example:
+
+```python
+>>> from odc_pycommons.security import *
+>>> from decimal import Decimal
+>>> number_validator = NumberDataValidator()
+>>> num1 = 123
+>>> num2 = 123.45
+>>> num3 = Decimal(22/7)
+>>> num3
+Decimal('3.142857142857142793701541449991054832935333251953125')
+>>> num4 = '99.00'
+>>> num5 = '$1.00'
+>>> for num in (num1, num2, num3, num4, num5):
+...     print('Input value "{}" of type {} is a number: {}'.format(num, type(num), number_validator.validate(num)))
+...
+Input value "123" of type <class 'int'> is a number: True
+Input value "123.45" of type <class 'float'> is a number: True
+Input value "3.142857142857142793701541449991054832935333251953125" of type <class 'decimal.Decimal'> is a number: True
+Input value "99.00" of type <class 'str'> is a number: True
+Input value "$1.00" of type <class 'str'> is a number: False
+```
+
