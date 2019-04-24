@@ -7,8 +7,8 @@ Simplify some common security related functionality.
 The following is available:
 
 * `is_valid_email` - **Function** that will test, by means of a regular expression, if a string confirms to the general accepted structure of an e-mail address. There may be some valid e-mails in the wild that will not pass as valid - just be aware of that.
-* `validate_string` - **Function**to quickly validate an input string based on some common criteria for string validation.
-* `mask_sensitive_string` - **Function**for easy masking of an input string
+* `validate_string` - **Function** to quickly validate an input string based on some common criteria for string validation.
+* `mask_sensitive_string` - **Function** for easy masking of an input string
 * `DataValidator` - **Base Class** not intended for direct usage. The `persistence` module classes make extensive use of the extended validator implementations.
 * `StringDataValidator` - **Class** that extends `DataValidator` and provides basic string validation, similar to `validate_string()` function
 * `NumberDataValidator` - **Class** that extends `DataValidator` and provides validation for numbers
@@ -114,11 +114,35 @@ Parameters:
 
 ## Example usage of  `DataValidator`
 
-Todo...
+Base class used by `StringDataValidator` and `NumberDataValidator`.
+
+The base class can be initialized with a logger using the parameter `logger` (default is to use the default logger that logs to `STDOUT`).
+
+There is only one class method you can use to override with your own implementation should you wish to. The source code comments should be sufficient for an overview of how to accomplish this.
 
 ## Example usage of `StringDataValidator`
 
-Todo...
+Example usage:
+
+```python
+>>> from odc_pycommons.security import *
+>>> string_validator = StringDataValidator()
+>>> string_validator.validate('Hello World!')
+True
+>>> string_validator.validate('Hello World!', min_length=3, max_length=5)
+False
+```
+
+Parameters for the `StringDataValidator.**validate**` method:
+
+| Parameter Name | Required | Default value |
+|:--------------:|:--------:|---------------|
+| `data`                       | Yes | N/A - must be set |
+| `min_length`                 | No  | 1 |
+| `max_length`                 | No  | 255 |
+| `start_with_alpha`           | No  | True |
+| `contain_at_least_one_space` | No  | False |
+| `can_be_none`                | No  | False |
 
 ## Example usage of `NumberDataValidator`
 
