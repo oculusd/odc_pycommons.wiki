@@ -84,4 +84,6 @@ To check the log file, open a terminal (or command prompt in Windows). Navigate 
 | 0017          | Inspect the log file |
 | 0018          | The logged line is displayed |
 
+#  Further reading:
 
+* The Python [basic logging tutorial](https://docs.python.org/3/howto/logging.html#logging-basic-tutorial)
