@@ -13,4 +13,4 @@ Try one of the following resources:
 
 # Release alignment
 
-The documentation was aligned to [release-0.2.0](https://github.com/oculusd/odc_pycommons/releases) on 20 April 2019
+The documentation was aligned to [release-0.3.1](https://github.com/oculusd/odc_pycommons/releases) on 24 April 2019
