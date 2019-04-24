@@ -1,4 +1,4 @@
-Applicable Releases: `release-0.2.0`, `release-0.3.0`
+Applicable Releases: `release-0.2.0`, `release-0.3.1`
 
 # Aim of the classes and functions
 
