@@ -6,7 +6,7 @@ The `Ping` function is a quick way to verify that the API is up and functioning.
 
 # Preparing to run the example
 
-What my help is to set the environment variable `DEBUG` to 1: `$ export DEBUG=1`
+What may help is to set the environment variable `DEBUG` to 1: `$ export DEBUG=1`
 
 # Example code
 
