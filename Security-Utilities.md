@@ -106,7 +106,7 @@ Parameters:
 | Parameter Name | Required | Default value |
 |:--------------:|:--------:|---------------|
 | `input_str`             | Yes | N/A - must be set |
-| `mask_flag`             | No | `DEPRECATED` will be removed in a future relase |
+| `mask_flag`             | No | `DEPRECATED` will be removed in a future release |
 | `use_fixed_mask_length` | No | True |
 | `mask_length`           | No | 8    |
 | `mask_char`             | No | "*"  |
